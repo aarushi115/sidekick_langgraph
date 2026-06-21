@@ -1,4 +1,4 @@
-# Agentic AI Sidekick: Worker-Evaluator Loop with Live Web Search
+# Agentic AI Sidekick: Worker-Evaluator Loop 
 
 A production-ready, autonomous multi-agent system built on **LangGraph** that implements the advanced **Worker-Evaluator Design Pattern**. The application features an autonomous loop where a Worker Agent drafts responses, a structured Inspector Agent critiques the work against user-defined success criteria, and a live Tool Node provides real-time web browsing capabilities via DuckDuckGo without requiring a paid search API key.
 
